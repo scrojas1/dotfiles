@@ -1,0 +1,44 @@
+# General
+color=011627
+font=JetBrains Mono
+font-size=20
+ignore-empty-password
+show-failed-attempts
+indicator-idle-visible
+indicator-caps-lock
+
+# Indicator
+indicator-radius=90
+indicator-thickness=6
+line-uses-inside
+
+# Inside colors
+inside-color=0b253a
+inside-clear-color=0b253a
+inside-ver-color=0b253a
+inside-wrong-color=0b253a
+inside-caps-lock-color=0b253a
+
+# Ring colors
+ring-color=7e57c2
+ring-clear-color=5f7e97
+ring-ver-color=82aaff
+ring-wrong-color=ef5350
+ring-caps-lock-color=ffeb95
+
+# Text colors
+text-color=d6deeb
+text-clear-color=d6deeb
+text-ver-color=82aaff
+text-wrong-color=ef5350
+text-caps-lock-color=ffeb95
+
+# Keystroke feedback
+key-hl-color=7fdbca
+bs-hl-color=c792ea
+separator-color=011627
+
+# Keyboard layout
+layout-bg-color=011627
+layout-text-color=d6deeb
+layout-border-color=011627
